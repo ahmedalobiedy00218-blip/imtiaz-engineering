@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imtiaz Engineering Company - Precision & Innovation</title>
+    <style>
+        /* Color Scheme: Steel Gray, Bright Orange Accent, White */
+        :root {
+            --primary-gray: #34495e; /* Steel Gray/Dark Blue */
+            --accent-orange: #e67e22; /* Bright Orange */
+            --light-bg: #ecf0f1; /* Light Gray/Off-White */
+            --text-dark: #2c3e50;
+            --text-light: white;
+            --section-bg: white;
+        }
+
+        /* Base Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: var(--light-bg);
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: var(--primary-gray);
+            padding: 15px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.6em;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent-orange);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--light-bg);
+            padding: 120px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-orange);
+        }
+
+        .hero h1 {
+            color: var(--primary-gray);
+            font-size: 3.2em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.4em;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+        }
+
+        /* Call to Action Button */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-orange);
+            color: var(--text-light);
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #d35400; /* Darker orange on hover */
+        }
+
+        /* Main Content Styling */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: var(--primary-gray);
+            margin-bottom: 50px;
+        }
+        
+        /* New Feature/USP Grid Style */
+        .usp-grid {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            text-align: left;
+            padding: 30px 0;
+        }
+        
+        .usp-item {
+            width: calc(33% - 40px);
+            padding: 20px;
+            border-left: 4px solid var(--accent-orange);
+            margin-bottom: 20px;
+        }
+        
+        .usp-item h4 {
+            color: var(--accent-orange);
+            font-size: 1.3em;
+            margin-top: 0;
+        }
+
+        /* Service Cards */
+        .service-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: var(--section-bg);
+            border: 1px solid #ddd;
+            border-top: 5px solid var(--accent-orange);
+            border-radius: 6px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            width: 30%;
+            min-width: 280px;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: var(--primary-gray);
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        .card ul {
+            text-align: left;
+            list-style: none;
+            padding-left: 0;
+        }
+        .card ul li {
+            margin-bottom: 8px;
+            padding-left: 1.2em;
+            text-indent: -1.2em;
+        }
+        .card ul li::before {
+            content: '✓'; /* Checkmark icon */
+            color: var(--accent-orange); 
+            font-weight: bold;
+            display: inline-block;
+            width: 1.2em;
+        }
+
+
+        /* Contact Info Styling */
+        .contact-info {
+            text-align: center;
+            padding: 40px 0;
+            background-color: var(--section-bg);
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 1.2em;
+            font-weight: 500;
+        }
+
+        .contact-info a {
+            color: var(--accent-orange);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-gray);
+            color: var(--text-light);
+            text-align: center;
+            padding: 25px 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                Imtiaz <span>Engineering</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#whyus">Why Us</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Engineering Excellence, Built on Trust.</h1>
+        <p>Providing innovative and reliable engineering solutions across multiple industries.</p>
+        <a href="#services" class="cta-button">Explore Services</a>
+    </section>
+    
+    <section id="whyus" class="container" style="background-color: var(--light-bg); border-radius: 8px; margin-top: -50px;">
+        <h2 class="section-title">Our Commitment to Engineering Quality</h2>
+        <div class="usp-grid">
+            <div class="usp-item">
+                <h4>Data-Driven Design</h4>
+                <p>We leverage advanced simulation and BIM modeling to ensure structural integrity and optimize material use before construction begins.</p>
+            </div>
+            <div class="usp-item">
+                <h4>Safety First Culture</h4>
+                <p>Adherence to international safety standards (e.g., OSHA/ISO) is non-negotiable, protecting personnel and project assets at every phase.</p>
+            </div>
+            <div class="usp-item">
+                <h4>Sustainable Solutions</h4>
+                <p>Focused on energy efficiency, minimizing waste, and implementing technologies that ensure long-term environmental sustainability.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2 class="section-title">Core Engineering Services</h2>
+        <div class="service-grid">
+            
+            <div class="card">
+                <h3>Civil & Structural</h3>
+                <ul>
+                    <li>Foundation & Retaining Walls</li>
+                    <li>Feasibility Studies & Planning</li>
+                    <li>Infrastructure & Utilities</li>
+                    <li>Advanced Materials Consulting</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Mechanical Systems</h3>
+                <ul>
+                    <li>HVAC and Ventilation Design</li>
+                    <li>Industrial Equipment Integration</li>
+                    <li>Piping & Fluid Dynamics</li>
+                    <li>Preventative Maintenance Plans</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Electrical & Control</h3>
+                <ul>
+                    <li>Power Distribution Network Design</li>
+                    <li>Automated Control Systems (PLC)</li>
+                    <li>Low & High Voltage Installations</li>
+                    <li>Energy Audits & Optimization</li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Email: <a href="mailto:engineeringimtiaz@gmail.com">engineeringimtiaz@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Imtiaz Engineering Company. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
